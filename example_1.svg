@@ -1,0 +1,33 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg" version="1.1">
+	<circle cx="200" cy="200" r="200"/>
+	<circle cx="370.000000" cy="200.000000" r="30.000000" fill="white"/>
+	<text x="370.000000" y="215.000000" font-size="45.000000" text-anchor="middle" fill="black">e</text>
+	<line x1="334.642119" y1="207.678080" x2= "95.585299" y2="285.352349" stroke="white" stroke-width="1.811949" />
+	<polygon points="89.878960,287.206451 100.619731,281.430328 101.963546,285.566166" fill="white"/>
+	<line x1="336.881812" y1="185.428856" x2= "97.824992" y2="107.754587" stroke="white" stroke-width="1.811949" />
+	<polygon points="92.118653,105.900485 104.203239,107.540769 102.859423,111.676608" fill="white"/>
+	<circle cx="252.532889" cy="361.679608" r="30.000000" fill="white"/>
+	<text x="252.532889" y="376.679608" font-size="45.000000" text-anchor="middle" fill="black">d</text>
+	<line x1="234.304415" y1="330.424922" x2= "86.559175" y2="127.071045" stroke="white" stroke-width="1.811949" />
+	<polygon points="83.032464,122.216943 91.844964,130.647102 88.326810,133.203191" fill="white"/>
+	<line x1="256.156787" y1="325.679608" x2= "256.156787" y2="74.320392" stroke="white" stroke-width="1.811949" />
+	<polygon points="256.156787,68.320392 258.331126,80.320392 253.982448,80.320392" fill="white"/>
+	<circle cx="62.467111" cy="299.923493" r="30.000000" fill="white"/>
+	<text x="62.467111" y="314.923493" font-size="45.000000" text-anchor="middle" fill="black">c</text>
+	<line x1="97.824992" y1="292.245413" x2= "336.881812" y2="214.571144" stroke="white" stroke-width="1.811949" />
+	<polygon points="342.588151,212.717042 331.847380,218.493165 330.503565,214.357327" fill="white"/>
+	<line x1="86.559175" y1="272.928955" x2= "234.304415" y2="69.575078" stroke="white" stroke-width="1.811949" />
+	<polygon points="237.831127,64.720976 232.536781,75.707224 229.018627,73.151136" fill="white"/>
+	<circle cx="62.467111" cy="100.076507" r="30.000000" fill="white"/>
+	<text x="62.467111" y="115.076507" font-size="45.000000" text-anchor="middle" fill="black">b</text>
+	<line x1="95.585299" y1="114.647651" x2= "334.642119" y2="192.321920" stroke="white" stroke-width="1.811949" />
+	<polygon points="340.348458,194.176022 328.263872,192.535738 329.607688,188.399899" fill="white"/>
+	<line x1="80.695585" y1="131.331193" x2= "228.440825" y2="334.685070" stroke="white" stroke-width="1.811949" />
+	<polygon points="231.967536,339.539172 223.155036,331.109012 226.673190,328.552924" fill="white"/>
+	<circle cx="252.532889" cy="38.320392" r="30.000000" fill="white"/>
+	<text x="252.532889" y="53.320392" font-size="45.000000" text-anchor="middle" fill="black">a</text>
+	<line x1="248.908991" y1="74.320392" x2= "248.908991" y2="325.679608" stroke="white" stroke-width="1.811949" />
+	<polygon points="248.908991,331.679608 246.734652,319.679608 251.083330,319.679608" fill="white"/>
+	<line x1="228.440825" y1="65.314930" x2= "80.695585" y2="268.668807" stroke="white" stroke-width="1.811949" />
+	<polygon points="77.168873,273.522909 82.463219,262.536661 85.981373,265.092750" fill="white"/>
+</svg>

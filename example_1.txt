@@ -1,0 +1,6 @@
+example_1	0	0
+e	c	b
+d	b	a
+c	e	a
+b	e	d
+a	d	c
